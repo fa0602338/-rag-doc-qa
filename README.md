@@ -4,10 +4,9 @@ Upload PDFs, ask questions in plain English, and get answers grounded in
 the actual document text — every answer shows exactly which page it came
 from, so you can verify it instead of trusting a black box.
 
-**[🔗 Live Demo](#)** &nbsp;·&nbsp; Built by [FAHAAHMED](https://linkedin.com/in/your-profile)
-
-![screenshot placeholder](docs/screenshot.png)
-
+**[🔗 Live Demo](#)** &nbsp;·&nbsp; Built by [FAHAAHMED]()
+www.linkedin.com/in/
+fahad-ahmed123
 ## Why I built this
 
 Reading through long PDFs (research papers, contracts, reports) to find one
