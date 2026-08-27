@@ -4,7 +4,7 @@ Upload PDFs, ask questions in plain English, and get answers grounded in
 the actual document text — every answer shows exactly which page it came
 from, so you can verify it instead of trusting a black box.
 
-**[🔗 Live Demo](#)** &nbsp;·&nbsp; Built by [Your Name](https://linkedin.com/in/your-profile)
+**[🔗 Live Demo](#)** &nbsp;·&nbsp; Built by [FAHAAHMED](https://linkedin.com/in/your-profile)
 
 ![screenshot placeholder](docs/screenshot.png)
 
